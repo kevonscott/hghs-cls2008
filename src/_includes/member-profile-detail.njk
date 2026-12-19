@@ -1,0 +1,7 @@
+{% if memberProfile.schoolProgram or memberProfile.schoolRole %}
+<span class="member-profile-detail">[
+  {%- if memberProfile.schoolProgram -%}{{ memberProfile.schoolProgram }}{%- endif -%}
+  {%- if memberProfile.schoolProgram and memberProfile.schoolRole -%} / {%- endif -%}
+  {%- if memberProfile.schoolRole -%}{{ memberProfile.schoolRole }}{%- endif -%}
+]</span>
+{% endif %}

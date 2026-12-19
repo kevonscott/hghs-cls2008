@@ -1,0 +1,56 @@
+[
+  {
+    "date": "2028-07-28",
+    "startTime": null,
+    "endTime": null,
+    "title": "Meet-and-Greet & School Visit",
+    "location": "Happy Grove High School (Pending Confirmation)",
+    "details": [
+      "Polo and jeans attire",
+      "Reconnect with classmates and teachers",
+      "Tour the school and see what's new",
+      "Visit the reunion legacy project",
+      "Commemorative group photos",
+      "Welcome gifts"
+    ]
+  },
+  {
+    "date": "2028-07-29",
+    "startTime": null,
+    "endTime": null,
+    "title": "Beach Day",
+    "location": "Boston Beach (Pending Confirmation)",
+    "details": [
+      "Relax and reconnect with classmates",
+      "Enjoy one of Portland's most popular beaches",
+      "Refreshments available",
+      "Alumni interaction and networking",
+      "Additional activities will be announced closer to the reunion"
+    ]
+  },
+  {
+    "date": "2028-07-30",
+    "startTime": null,
+    "endTime": null,
+    "title": "Church Service",
+    "location": null,
+    "details": [
+      "Join classmates, teachers, and staff for worship",
+      "A celebration of friendship, memories, and community"
+    ]
+  },
+  {
+    "date": "2028-07-30",
+    "startTime": null,
+    "endTime": null,
+    "title": "Dinner & Awards Ceremony",
+    "location": null,
+    "details": [
+      "Formal reunion dinner",
+      "Recognition of outstanding alumni",
+      "Tribute to teachers and community supporters",
+      "Awards and special presentations",
+      "Photo opportunities and fellowship"
+    ]
+  }
+]

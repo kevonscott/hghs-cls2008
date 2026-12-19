@@ -1,0 +1,69 @@
+[
+  {
+    "task": "Develop the awards program",
+    "description": "Define recognition categories, nomination criteria, and award presentations for alumni, teachers, and community contributors.",
+    "status": "In Progress",
+    "completedDate": null
+  },
+  {
+    "task": "Plan the school legacy project",
+    "description": "Coordinate the reunion's contribution to Happy Grove High School through construction and donation initiatives that leave a lasting impact.",
+    "status": "In Progress",
+    "completedDate": null
+  },
+  {
+    "task": "Develop the reunion website",
+    "description": "Create a central hub for reunion information, updates, and alumni engagement.",
+    "status": "In Progress",
+    "completedDate": null
+  },
+  {
+    "task": "Secure sponsors and community partners",
+    "description": "Build partnerships and obtain sponsorship support for reunion events, memorabilia, and school improvement projects.",
+    "status": "In Progress",
+    "completedDate": null
+  },
+  {
+    "task": "Launch fundraising program",
+    "description": "Prepare and execute fundraising campaigns to support reunion activities and school legacy initiatives.",
+    "status": "In Progress",
+    "completedDate": null
+  },
+  {
+    "task": "Finalize venue bookings",
+    "description": "Confirm the venues needed for reunion events and finalize their booking arrangements.",
+    "status": "In Progress",
+    "completedDate": null
+  },
+  {
+    "task": "Establish a bank account for donations and fundraising",
+    "description": "Finalize banking arrangements and online payment capabilities to support fundraising activities.",
+    "status": "Pending",
+    "completedDate": null
+  },
+  {
+    "task": "Create official reunion communications",
+    "description": "Establish the reunion email and social media accounts, branding, and official correspondence materials for outreach and engagement.",
+    "status": "Complete",
+    "completedDate": "2026-08-22"
+  },
+  {
+    "task": "Confirm reunion dates",
+    "description": "Finalize the reunion week dates through alumni polling and committee approval.",
+    "status": "Complete",
+    "completedDate": "2026-05-02"
+  },
+  {
+    "task": "Establish the subcommittees",
+    "description": "Create specialized planning groups and define responsibilities for fundraising, sponsorship, events, awards, marketing, and budgeting.",
+    "status": "Complete",
+    "completedDate": "2026-10-03"
+  },
+  {
+    "task": "Establish the board members",
+    "description": "Confirm the leadership team responsible for overseeing reunion planning and decision-making.",
+    "status": "Complete",
+    "completedDate": "2026-10-03"
+  }
+]
+

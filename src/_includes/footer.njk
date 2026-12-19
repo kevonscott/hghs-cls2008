@@ -1,0 +1,16 @@
+<footer>
+  <p>
+    {{ site.name }} Class of {{ site.classYear }} ·
+    <a href="{{ site.schoolUrl }}" target="_blank" rel="noopener noreferrer">Visit the school</a> ·
+    <a href="mailto:{{ site.contactEmail }}">Contact us: {{ site.contactEmail }}</a> ·
+    <a href="{{ site.repositoryUrl }}" target="_blank" rel="noopener noreferrer">View source on GitHub</a>
+  </p>
+  <nav class="social-links" aria-label="Social media">
+    {% for link in site.socialLinks %}
+    <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">
+      <img class="social-icon" src="{{ link.icon }}" alt="">
+      {{ link.name }}
+    </a>
+    {% endfor %}
+  </nav>
+</footer>

@@ -1,0 +1,66 @@
+---
+title: "Events"
+layout: "layout.njk"
+---
+
+<section class="page-section">
+  <div class="section-heading">
+    <p class="eyebrow">{{ site.reunionDates.label }}</p>
+    <h1>Reunion week events</h1>
+    <p>All times are {{ site.timeZone.label }}.</p>
+  </div>
+  <div class="event-grid" data-time-zone-offset="{{ site.timeZone.offset }}">
+  {% for event in events %}
+    <article class="event-card" data-event-date="{{ event.date }}">
+      <time class="event-date" datetime="{{ event.date }}">{{ event.date | eventDateLabel }}</time>
+      <h3>{{ event.title }}</h3>
+      <p class="event-time">
+        {% if event.startTime and event.endTime %}
+          <time datetime="{{ event.date }}T{{ event.startTime }}{{ site.timeZone.offset }}">{{ event.startTime }}</time>
+          –
+          <time datetime="{{ event.date }}T{{ event.endTime }}{{ site.timeZone.offset }}">{{ event.endTime }}</time>
+        {% elif event.startTime %}
+          Starts at <time datetime="{{ event.date }}T{{ event.startTime }}{{ site.timeZone.offset }}">{{ event.startTime }}</time>
+        {% elif event.endTime %}
+          Ends at <time datetime="{{ event.date }}T{{ event.endTime }}{{ site.timeZone.offset }}">{{ event.endTime }}</time>
+        {% else %}
+          Time to be announced
+        {% endif %}
+      </p>
+      <p class="event-location">
+        {% if event.location %}{{ event.location }}{% else %}Location to be announced{% endif %}
+      </p>
+      {% if event.details.length %}
+      <ul class="event-details">
+        {% for detail in event.details %}
+        <li>{{ detail }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </article>
+  {% endfor %}
+  </div>
+  <p id="no-upcoming-events" class="event-empty" hidden>No upcoming events are currently scheduled.</p>
+</section>
+
+<script>
+  const MILLISECONDS_PER_DAY = 24 * 60 * 60 * 1000;
+  const MIDNIGHT_SUFFIX = "T00:00:00";
+  const eventCards = document.querySelectorAll(".event-card[data-event-date]");
+  const timeZoneOffset = document.querySelector(".event-grid").dataset.timeZoneOffset;
+  const currentTimestamp = Date.now();
+  let upcomingCount = 0;
+
+  eventCards.forEach((card) => {
+    const eventDayEndsAt = Date.parse(`${card.dataset.eventDate}${MIDNIGHT_SUFFIX}${timeZoneOffset}`)
+      + MILLISECONDS_PER_DAY;
+    if (currentTimestamp >= eventDayEndsAt) {
+      card.remove();
+    } else {
+      upcomingCount++;
+    }
+  });
+
+  document.getElementById("no-upcoming-events").hidden = upcomingCount > 0;
+</script>
+

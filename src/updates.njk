@@ -1,0 +1,25 @@
+---
+title: "Updates"
+layout: "layout.njk"
+---
+
+<section class="page-section">
+  <div class="section-heading">
+    <p class="eyebrow">Reunion news</p>
+    <h1>Updates</h1>
+    <p class="section-description">News and announcements from the reunion team.</p>
+  </div>
+  {% if updates.length %}
+  <div class="update-list">
+    {% for update in updates | sort(true, false, "date") %}
+    <article class="update-card">
+      <time class="update-date" datetime="{{ update.date | escape }}">{{ update.date | completionDateLabel }}</time>
+      <h2>{{ update.title | escape }}</h2>
+      <p>{{ update.message | escape }}</p>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="update-empty">No updates yet. Please check back soon.</p>
+  {% endif %}
+</section>

@@ -1,0 +1,35 @@
+---
+title: "Tasks"
+layout: "layout.njk"
+---
+
+<section class="page-section">
+  <div class="section-heading">
+    <p class="eyebrow">Planning progress</p>
+    <h1>Planning tasks</h1>
+  </div>
+  {% set tasksByStatus = tasks | groupby("status") %}
+  <section class="task-summary" aria-labelledby="task-summary-heading">
+    <h2 id="task-summary-heading">Progress summary</h2>
+    <ul class="task-summary-list">
+      <li class="status status-complete">Completed: {{ tasksByStatus.Complete | default([]) | length }}</li>
+      <li class="status status-in-progress">In Progress: {{ tasksByStatus["In Progress"] | default([]) | length }}</li>
+      <li class="status">Pending: {{ tasksByStatus.Pending | default([]) | length }}</li>
+    </ul>
+  </section>
+  <div class="task-list">
+  {% for item in tasks | sortTasksByStatus %}
+    <article class="task-row">
+      <div>
+        <h3>{{ item.task }}</h3>
+        <p class="task-description">{{ item.description }}</p>
+        {% if item.status == "Complete" and item.completedDate %}
+        <p class="task-completed">Completed <time datetime="{{ item.completedDate }}">{{ item.completedDate | completionDateLabel }}</time></p>
+        {% endif %}
+      </div>
+      <span class="status status-{{ item.status | lower | replace(' ', '-') }}">{{ item.status }}</span>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+

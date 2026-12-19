@@ -1,0 +1,30 @@
+{
+  "name": "Happy Grove High School",
+  "shortName": "Happy Grove",
+  "classYear": "2008",
+  "schoolUrl": "https://happygroveschool.com/",
+  "repositoryUrl": "https://github.com/kevonscott/hghs-cls2008",
+  "donationUrl": "https://happygroveschool.com/",
+  "contactEmail": "hghsreunion2008@gmail.com",
+  "timeZone": {
+    "offset": "-05:00",
+    "label": "Jamaica time (UTC-05:00)"
+  },
+  "socialLinks": [
+    {
+      "name": "Instagram",
+      "icon": "/images/instagram.svg",
+      "url": "https://www.instagram.com/hghsclassof2008?lqvp=MXQ3M3hkYjA0Ymh4OA=="
+    },
+    {
+      "name": "Facebook",
+      "icon": "/images/facebook.svg",
+      "url": "https://www.facebook.com/share/19yQhDvC2q/?mibextid=wwXIfr"
+    }
+  ],
+  "reunionDates": {
+    "startDate": "2028-07-28",
+    "endDate": "2028-07-30",
+    "label": "July 28–30, 2028"
+  }
+}

@@ -1,0 +1,53 @@
+---
+title: "Committee"
+layout: "layout.njk"
+---
+
+<section class="page-section">
+  <div class="section-heading">
+    <p class="eyebrow">Organizing team</p>
+    <h1>Planning committee</h1>
+    <p class="section-description">Meet the executive team and working groups organizing the reunion.</p>
+  </div>
+
+  <section class="committee-subsection" aria-labelledby="executive-roles-heading">
+    <h3 id="executive-roles-heading" class="committee-subsection-title">Executive Roles</h3>
+    <div class="executive-grid">
+    {% for member in committeeMembers %}
+      {% if member.executiveRole %}
+      <article class="executive-card">
+        <p class="executive-role">{{ member.executiveRole }}</p>
+        {% set memberProfile = member %}
+        <h4>{{ member.name }} {% include "member-profile-detail.njk" %}</h4>
+      </article>
+      {% endif %}
+    {% endfor %}
+    </div>
+  </section>
+
+  <section class="committee-subsection" aria-labelledby="working-groups-heading">
+    <h3 id="working-groups-heading" class="committee-subsection-title">Working Groups</h3>
+    <div class="working-group-grid">
+    {% for group in workingGroups %}
+      <article class="working-group-card">
+        <span class="working-group-marker" aria-hidden="true"></span>
+        <div>
+          <h3>{{ group.name }}</h3>
+          {% if group.members %}
+          <ul class="working-group-members">
+            {% for memberId in group.members %}
+            {% set memberProfile = committeeMembers | findCommitteeMember(memberId) %}
+            <li>
+              <strong>{{ memberProfile.name }}</strong>
+              {% include "member-profile-detail.njk" %}
+            </li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </div>
+      </article>
+    {% endfor %}
+    </div>
+  </section>
+</section>
+

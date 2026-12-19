@@ -1,0 +1,100 @@
+[
+  {
+    "id": "jen-ele",
+    "name": "Jen-ele Singh",
+    "schoolProgram": "Science",
+    "schoolRole": null,
+    "executiveRole": "Chair"
+  },
+  {
+    "id": "sana-kay",
+    "name": "Sana-Kay Whyte",
+    "schoolProgram": "Science",
+    "schoolRole": null,
+    "executiveRole": "Vice Chair"
+  },
+  {
+    "id": "remona",
+    "name": "Remona Cole",
+    "schoolProgram": null,
+    "schoolRole": null,
+    "executiveRole": "Secretary"
+  },
+  {
+    "id": "sandrene",
+    "name": "Sandrene Brown-Rhooms",
+    "schoolProgram": "Science",
+    "schoolRole": null,
+    "executiveRole": "Finance"
+  },
+  {
+    "id": "crysan",
+    "name": "Crysan Wilson",
+    "schoolProgram": null,
+    "schoolRole": null,
+    "executiveRole": "Public Relations Officer (PRO)"
+  },
+  {
+    "id": "clayton",
+    "name": "Clayton Gordon",
+    "schoolProgram": "Science",
+    "schoolRole": null,
+    "executiveRole": null
+  },
+  {
+    "id": "chevon-douglas",
+    "name": "Chevon Douglas",
+    "schoolProgram": "Engineering",
+    "schoolRole": null,
+    "executiveRole": null
+  },
+  {
+    "id": "racquel",
+    "name": "Racquel Stewart",
+    "schoolProgram": null,
+    "schoolRole": null,
+    "executiveRole": null
+  },
+  {
+    "id": "michael-davis",
+    "name": "Michael Davis",
+    "schoolProgram": null,
+    "schoolRole": "Physics Teacher",
+    "executiveRole": null
+  },
+  {
+    "id": "kevon-scott",
+    "name": "Kevon Scott",
+    "schoolProgram": "Engineering",
+    "schoolRole": null,
+    "executiveRole": null
+  },
+  {
+    "id": "harviette",
+    "name": "Harviette",
+    "schoolProgram": null,
+    "schoolRole": null,
+    "executiveRole": null
+  },
+  {
+    "id": "jeleisa",
+    "name": "Jeleisa",
+    "schoolProgram": null,
+    "schoolRole": null,
+    "executiveRole": null
+  },
+  {
+    "id": "jody",
+    "name": "Jodian Taylor",
+    "schoolProgram": null,
+    "schoolRole": null,
+    "executiveRole": null
+  },
+  {
+    "id": "shippy",
+    "name": "Shippy",
+    "schoolProgram": null,
+    "schoolRole": null,
+    "executiveRole": null
+  }
+]
