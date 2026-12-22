@@ -15,7 +15,13 @@ test("task summary reflects task statuses, including zero counts", () => {
     const output = path.join(temporaryDirectory, "output");
     fs.cpSync(path.join(root, "src"), input, { recursive: true });
     const tasksPath = path.join(input, "_data", "tasks.json");
-    const tasks = JSON.parse(fs.readFileSync(tasksPath, "utf8"));
+    const tasks = ["Complete", "Complete", "In Progress", "In Progress", "Pending", "Pending", "Pending"]
+      .map((status, index) => ({
+        task: `Task ${index + 1}`,
+        description: "Test task",
+        status,
+        completedDate: null
+      }));
 
     for (const [fixture, expected] of [
       [tasks, [2, 2, 3]],

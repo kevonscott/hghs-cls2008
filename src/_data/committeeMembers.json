@@ -16,7 +16,7 @@
   {
     "id": "remona",
     "name": "Remona Cole",
-    "schoolProgram": null,
+    "schoolProgram": "Science",
     "schoolRole": null,
     "executiveRole": "Secretary"
   },
@@ -30,7 +30,7 @@
   {
     "id": "crysan",
     "name": "Crysan Wilson",
-    "schoolProgram": null,
+    "schoolProgram": "Business",
     "schoolRole": null,
     "executiveRole": "Public Relations Officer (PRO)"
   },
@@ -51,13 +51,13 @@
   {
     "id": "racquel",
     "name": "Racquel Stewart",
-    "schoolProgram": null,
+    "schoolProgram": "Visual Arts",
     "schoolRole": null,
     "executiveRole": null
   },
   {
-    "id": "michael-davis",
-    "name": "Michael Davis",
+    "id": "mikhael-davis",
+    "name": "Mikhael Davis",
     "schoolProgram": null,
     "schoolRole": "Physics Teacher",
     "executiveRole": null
@@ -71,29 +71,29 @@
   },
   {
     "id": "harviette",
-    "name": "Harviette",
-    "schoolProgram": null,
+    "name": "Harviette Donaldson",
+    "schoolProgram": "Visual Arts",
     "schoolRole": null,
     "executiveRole": null
   },
   {
     "id": "jeleisa",
-    "name": "Jeleisa",
-    "schoolProgram": null,
+    "name": "Jeleisa Black",
+    "schoolProgram": "Visual Arts",
     "schoolRole": null,
     "executiveRole": null
   },
   {
     "id": "jody",
     "name": "Jodian Taylor",
-    "schoolProgram": null,
+    "schoolProgram": "Science",
     "schoolRole": null,
     "executiveRole": null
   },
   {
     "id": "shippy",
-    "name": "Shippy",
-    "schoolProgram": null,
+    "name": "Johniesha Dunkley",
+    "schoolProgram": "Science",
     "schoolRole": null,
     "executiveRole": null
   }

@@ -33,12 +33,17 @@ test("event times and date boundaries use Jamaica time", () => {
     const output = path.join(temporaryDirectory, "output");
     fs.cpSync(path.join(root, "src"), input, { recursive: true });
     const eventsPath = path.join(input, "_data", "events.json");
-    const events = JSON.parse(fs.readFileSync(eventsPath, "utf8"));
-    events[0].startTime = "18:30";
-    events[0].endTime = "21:00";
-    events[1].startTime = "09:00";
-    events[2].endTime = "17:00";
+    const events = [
+      { date: "2028-07-28", startTime: "18:30", endTime: "21:00", title: "Event 1", location: null, details: [] },
+      { date: "2028-07-29", startTime: "09:00", endTime: null, title: "Event 2", location: null, details: [] },
+      { date: "2028-07-29", startTime: null, endTime: "17:00", title: "Event 3", location: null, details: [] }
+    ];
     fs.writeFileSync(eventsPath, JSON.stringify(events));
+    const sitePath = path.join(input, "_data", "site.json");
+    const site = JSON.parse(fs.readFileSync(sitePath, "utf8"));
+    site.timeZone = { offset: "-05:00", label: "Jamaica time (UTC-05:00)" };
+    site.reunionDates = { startDate: "2028-07-28", endDate: "2028-07-30", label: "July 28–30, 2028" };
+    fs.writeFileSync(sitePath, JSON.stringify(site));
 
     const result = spawnSync(process.execPath, [
       eleventy,

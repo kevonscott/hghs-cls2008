@@ -305,7 +305,8 @@ main {
 }
 
 .feature-grid,
-.event-grid {
+.event-grid,
+.project-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
@@ -313,6 +314,7 @@ main {
 
 .feature-card,
 .event-card,
+.project-card,
 .update-card,
 .task-row {
   border: 1px solid var(--line);
@@ -351,10 +353,14 @@ main {
   padding-top: 72px;
 }
 
+.event-card,
+.project-card {
+  border-top: 5px solid var(--gold);
+}
+
 .event-card {
   min-height: 190px;
   padding: 28px;
-  border-top: 5px solid var(--gold);
 }
 
 .event-card .event-date,
@@ -386,12 +392,63 @@ main {
 }
 
 .event-empty,
+.project-empty,
 .update-empty {
   padding: 20px;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--paper);
   color: var(--muted);
+}
+
+.project-card {
+  overflow: hidden;
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 28px;
+}
+
+.project-content h2,
+.project-contact h2 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  letter-spacing: normal;
+}
+
+.project-content h3 {
+  margin: 20px 0 6px;
+  font-size: 1rem;
+}
+
+.project-content p,
+.project-content ul {
+  color: var(--muted);
+}
+
+.project-content ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.project-content .project-cost {
+  margin: 20px 0 0;
+  color: var(--ink);
+}
+
+.project-contact {
+  margin-top: 40px;
+}
+
+.project-contact a {
+  color: var(--theme-primary);
 }
 
 .committee-subsection {
@@ -618,6 +675,16 @@ footer .social-links a {
 }
 
 @media (max-width: 900px) {
+  .header-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  header nav {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
   .hero {
     grid-template-columns: 1fr;
     margin: 24px;
@@ -629,7 +696,8 @@ footer .social-links a {
   }
 
   .feature-grid,
-  .event-grid {
+  .event-grid,
+  .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -647,6 +715,7 @@ footer .social-links a {
     min-height: auto;
     padding: 8px 16px 10px;
     align-items: center;
+    justify-content: flex-start;
     flex-wrap: wrap;
     column-gap: 16px;
     row-gap: 4px;
@@ -660,7 +729,7 @@ footer .social-links a {
     width: 100%;
     max-width: none;
     justify-content: space-between;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     gap: 0;
   }
 
@@ -688,6 +757,7 @@ footer .social-links a {
 
   .feature-grid,
   .event-grid,
+  .project-grid,
   .executive-grid,
   .working-group-grid {
     grid-template-columns: 1fr;

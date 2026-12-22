@@ -30,3 +30,14 @@ test("committee members use a consistent supported field shape", () => {
     }
   }
 });
+
+test("committee members use a supported school program or null", () => {
+  const supportedPrograms = new Set(["Science", "Engineering", "Visual Arts"]);
+
+  for (const member of committeeMembers) {
+    assert.ok(
+      member.schoolProgram === null || supportedPrograms.has(member.schoolProgram),
+      `Member ${member.id} has an unsupported school program: ${member.schoolProgram}`
+    );
+  }
+});

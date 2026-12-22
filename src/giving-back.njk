@@ -1,0 +1,46 @@
+---
+title: "Giving Back"
+layout: "layout.njk"
+---
+
+<section class="page-section">
+  <div class="section-heading">
+    <p class="eyebrow">Our shared legacy</p>
+    <h1>Giving Back</h1>
+    <p class="section-description">Together, we hope to support Happy Grove High School and make a lasting contribution to its community.</p>
+  </div>
+
+  {% if projects.length %}
+  <div class="project-grid">
+    {% for project in projects %}
+    <article class="project-card">
+      {% if project.image %}
+      <img class="project-image" src="{{ project.image.src | escape }}" alt="{{ project.image.alt | escape }}" loading="lazy">
+      {% endif %}
+      <div class="project-content">
+        <h2>{{ project.title | escape }}</h2>
+        <p>{{ project.description | escape }}</p>
+        <p class="project-cost"><strong>Estimated cost:</strong> {% if project.estimatedCost %}{{ project.estimatedCost | escape }}{% else %}To be determined{% endif %}</p>
+        <h3>Ways to help</h3>
+        {% if project.waysToHelp.length %}
+        <ul>
+          {% for way in project.waysToHelp %}
+          <li>{{ way | escape }}</li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p>Ways to contribute will be shared as plans develop.</p>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="project-empty">Our giving back projects are being planned. Please check back for details.</p>
+  {% endif %}
+
+  <section class="project-contact" aria-labelledby="project-contact-heading">
+    <h2 id="project-contact-heading">Get involved</h2>
+    <p>Have an idea or want to help? <a href="mailto:{{ site.contactEmail }}">Contact the reunion team</a>.</p>
+  </section>
+</section>

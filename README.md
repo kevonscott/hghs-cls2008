@@ -50,7 +50,7 @@ npm run build
 
 The final static site is generated in the `_site/` directory.
 
-Run the theme build tests with `npm test`.
+Run the tests with `npm test`. GitHub Actions also runs them on pull requests and pushes to `main`.
 
 ### Updates
 
@@ -65,6 +65,22 @@ Add announcements to `src/_data/updates.json`. Each entry has a `date` in `YYYY-
 ```
 
 The page displays updates newest first. An empty array displays a message that there are no updates yet.
+
+### Giving back projects
+
+Add confirmed projects to `src/_data/projects.json`. Each project has a title, description, estimated cost, ways to help, and an optional image:
+
+```json
+{
+  "title": "Project title",
+  "description": "How the project will support the school.",
+  "estimatedCost": null,
+  "waysToHelp": ["Contact the reunion team to offer support."],
+  "image": null
+}
+```
+
+Set `estimatedCost` to a display string including the currency (for example, `JMD $100,000`), or `null` when it is not yet known. Use an empty `waysToHelp` array if contribution details are pending. To add an image, put the file in `public/images/` and set `image` to an object such as `{"src": "/images/project.jpg", "alt": "Description of the image"}`. Use meaningful alt text, or an empty string for a decorative image.
 
 ### Event times
 
