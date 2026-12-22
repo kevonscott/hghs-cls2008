@@ -1,15 +1,15 @@
 :root {
   --theme-dark: #0d2a20;
   --theme-rgb: 18, 55, 42;
-  --theme-text-accent: #e7b74f;
+  --theme-text-accent: var(--marigold);
   --theme-text-soft: #dbe5df;
   --theme-text-subtle: #becbc4;
   --theme-text-kicker: #c8d4ce;
-  --theme-button-text: #0d2a20;
-  --theme-hero-glow: rgba(231, 183, 79, 0.16);
-  --theme-date-overlay: rgba(255, 255, 255, 0.08);
-  --school-purple: #7851a9;
-  --gold: #e7b74f;
+  --theme-button-text: var(--theme-dark);
+  --theme-hero-glow: color-mix(in srgb, var(--marigold) 16%, transparent);
+  --theme-date-overlay: rgba(255, 255, 255, 0.14);
+  --school-purple: #2D104B;
+  --marigold: #F2C438;
   --cream: #f7f4ec;
   --paper: #ffffff;
   --ink: #17211c;
@@ -18,16 +18,9 @@
   --shadow: 0 12px 32px rgba(var(--theme-rgb), 0.10);
 }
 
-:root[data-theme="royal-purple"] {
-  --theme-dark: #694696;
-  --theme-rgb: 120, 81, 169;
-  --theme-text-accent: #fff5ce;
-  --theme-text-soft: #ffffff;
-  --theme-text-subtle: #ffffff;
-  --theme-text-kicker: #ffffff;
-  --theme-button-text: #17211c;
-  --theme-hero-glow: rgba(231, 183, 79, 0.04);
-  --theme-date-overlay: rgba(0, 0, 0, 0.10);
+:root[data-theme="deep-purple"] {
+  --theme-dark: #1d0a31;
+  --theme-rgb: 45, 16, 75;
 }
 
 * {
@@ -146,7 +139,7 @@ main {
 
 .eyebrow {
   margin: 0 0 12px;
-  color: #8d6a1e;
+  color: var(--school-purple);
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.16em;
@@ -207,7 +200,7 @@ main {
 }
 
 .button-primary {
-  background: var(--gold);
+  background: var(--marigold);
   color: var(--theme-button-text);
 }
 
@@ -217,9 +210,9 @@ main {
 }
 
 .button-donate {
-  border-color: rgba(231, 183, 79, 0.55);
+  border-color: color-mix(in srgb, var(--marigold) 55%, transparent);
   color: var(--theme-text-accent);
-  background: rgba(231, 183, 79, 0.08);
+  background: color-mix(in srgb, var(--marigold) 8%, transparent);
 }
 
 .text-link {
@@ -228,7 +221,7 @@ main {
   color: var(--theme-primary);
   font-size: 0.9rem;
   font-weight: 800;
-  text-decoration-color: var(--gold);
+  text-decoration-color: var(--marigold);
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
 }
@@ -245,8 +238,8 @@ main {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  border: 1px solid rgba(231, 183, 79, 0.38);
-  border-radius: 999px 999px 24px 24px;
+  border: 2px solid color-mix(in srgb, var(--marigold) 65%, transparent);
+  border-radius: 999px;
   background: var(--theme-date-overlay);
   text-align: center;
 }
@@ -329,7 +322,7 @@ main {
 }
 
 .feature-number {
-  color: var(--gold);
+  color: var(--school-purple);
   font-family: Georgia, serif;
   font-size: 1.25rem;
   font-weight: 700;
@@ -355,7 +348,7 @@ main {
 
 .event-card,
 .project-card {
-  border-top: 5px solid var(--gold);
+  border-top: 5px solid var(--marigold);
 }
 
 .event-card {
@@ -365,7 +358,7 @@ main {
 
 .event-card .event-date,
 .update-card .update-date {
-  color: #8d6a1e;
+  color: var(--school-purple);
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -470,7 +463,7 @@ main {
 .executive-card {
   padding: 20px;
   border: 1px solid var(--line);
-  border-top: 4px solid var(--gold);
+  border-top: 4px solid var(--marigold);
   border-radius: 14px;
   background: var(--paper);
   box-shadow: 0 4px 14px rgba(var(--theme-rgb), 0.04);
@@ -478,7 +471,7 @@ main {
 
 .executive-role {
   margin: 0;
-  color: #8d6a1e;
+  color: var(--school-purple);
   font-size: 0.76rem;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -515,7 +508,7 @@ main {
   flex: 0 0 auto;
   margin-top: 8px;
   border-radius: 50%;
-  background: var(--gold);
+  background: var(--marigold);
 }
 
 .working-group-card h3 {
@@ -645,7 +638,7 @@ footer {
 footer a {
   color: var(--theme-primary);
   font-weight: 800;
-  text-decoration-color: var(--gold);
+  text-decoration-color: var(--marigold);
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
@@ -662,8 +655,8 @@ footer .social-links a {
   gap: 8px;
 }
 
-:root[data-theme="royal-purple"] footer .social-links a:hover,
-:root[data-theme="royal-purple"] footer .social-links a:focus-visible {
+footer .social-links a:hover,
+footer .social-links a:focus-visible {
   color: var(--theme-primary);
   background: rgba(255, 255, 255, 0.50);
 }

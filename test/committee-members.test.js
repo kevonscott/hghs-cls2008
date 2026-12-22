@@ -32,7 +32,7 @@ test("committee members use a consistent supported field shape", () => {
 });
 
 test("committee members use a supported school program or null", () => {
-  const supportedPrograms = new Set(["Science", "Engineering", "Visual Arts"]);
+  const supportedPrograms = new Set(["Science", "Engineering", "Visual Arts", "Business"]);
 
   for (const member of committeeMembers) {
     assert.ok(

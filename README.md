@@ -88,14 +88,14 @@ In `src/_data/events.json`, enter `date` as `YYYY-MM-DD` and `startTime` and `en
 
 ### Theme
 
-The default theme is `forest-green`. To build or preview the site in royal purple, set `SITE_THEME` before starting Eleventy:
+Supported themes: `deep-purple`, `forest-green`. Set `SITE_THEME` to a supported theme when building or starting the development server, replacing `<theme>` below:
 
 ```sh
-SITE_THEME=royal-purple npm run build
-SITE_THEME=royal-purple npm start
+SITE_THEME="<theme>" npm run build
+SITE_THEME="<theme>" npm start
 ```
 
-In PowerShell, use `$env:SITE_THEME = "royal-purple"` before running the npm command. Remove the variable (`Remove-Item Env:SITE_THEME`) to return to the default. Only `forest-green` and `royal-purple` are accepted; an invalid value fails the build. The choice is applied at build time, so changing it requires a rebuild.
+In PowerShell, set `$env:SITE_THEME = "<theme>"` before running the npm command. Leave `SITE_THEME` unset to use the default configured in `src/_data/theme.js`. Restart the development server to apply a different theme.
 
 ---
 
@@ -117,7 +117,7 @@ Root directory: `/`
 
 Node.js version: specified in `.nvmrc`
 
-To deploy the royal-purple theme, set `SITE_THEME` to `royal-purple` under **Settings > Variables and Secrets** in Cloudflare Pages and redeploy. Leave it unset for forest green.
+To select a theme, set `SITE_THEME` under **Settings > Variables and Secrets** in Cloudflare Pages and redeploy. Leave it unset to use the default.
 
 
 Deployment steps:
